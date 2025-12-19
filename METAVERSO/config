@@ -1,0 +1,28 @@
+[core]
+	repositoryformatversion = 0
+	filemode = false
+	bare = false
+	logallrefupdates = true
+	symlinks = false
+	ignorecase = true
+[remote "origin"]
+	url = https://github.com/OsoPanda1/project-genesis.git
+	fetch = +refs/heads/*:refs/remotes/origin/*
+[branch "main"]
+	remote = origin
+	merge = refs/heads/main
+[remote "otro-repo"]
+	url = https://github.com/OsoPanda1/genesis-digytamv-nexus.git
+	fetch = +refs/heads/*:refs/remotes/otro-repo/*
+[submodule "genesis-digytamv-nexus"]
+	url = https://github.com/OsoPanda1/genesis-digytamv-nexus.git
+	active = true
+[submodule "tamv-mdx4-nexus"]
+	url = https://github.com/OsoPanda1/tamv-mdx4-nexus.git
+	active = true
+[submodule "metaverso-latino-tamv-online"]
+	url = https://github.com/OsoPanda1/metaverso-latino-tamv-online.git
+	active = true
+[submodule "repo-docs-hub"]
+	url = https://github.com/OsoPanda1/repo-docs-hub.git
+	active = true
